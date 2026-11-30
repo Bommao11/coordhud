@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "coordhud",
+  "version": "1.0.0",
+  "name": "Coord HUD",
+  "description": "Hiển thị tọa độ XYZ trên màn hình, kể cả khi đang ở màn hình login AuthMe.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.coordhud.CoordHudMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
